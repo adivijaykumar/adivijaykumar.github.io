@@ -6,7 +6,7 @@ My name is Aditya Vijaykumar. To reach out digitally, use `avijaykumar [at] uchi
 
 1. I work on various physics and astrophysics aspects of gravitational waves. My work involves both theory and computation, as well as an understanding of experimental data from gravitational-wave detectors. More information about my research [can be found here](https://adivijaykumar.github.io/research/).
 
-1. I currently reside in Chicago, where I am an Eric and Wendy Schmidt AI in Science Fellow and KICP Associate Fellow at the [Kavli Institute for Cosmological Physics](https://kicp.uchicago.edu/) (KICP), The University of Chicago.
+1. I currently reside in Chicago, where I am an [Eric and Wendy Schmidt AI in Science Fellow](https://datascience.uchicago.edu/people/aditya-vijaykumar/) and KICP Associate Fellow at the [Kavli Institute for Cosmological Physics](https://kavlicosmo.uchicago.edu/people/profile/aditya-vijaykumar/) (KICP), The University of Chicago.
 
 1. Before moving to Chicago, I was a CITA Postdoctoral Fellow at the [Canadian Institute for Theoretical Astrophysics](https://www.cita.utoronto.ca/) (CITA), Toronto.
 
