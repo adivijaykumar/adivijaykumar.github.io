@@ -13,6 +13,9 @@ pkg-config = "*"
 [activation.env]
 # Keep gems inside the repo (vendor/ is already excluded by _config.yml)
 BUNDLE_PATH = "$PIXI_PROJECT_ROOT/vendor/bundle"
+# Read files as UTF-8 even when the shell has no UTF-8 locale set
+# (otherwise Sass fails with "Invalid US-ASCII character")
+RUBYOPT = "-Eutf-8"
 
 [tasks]
 install = "bundle install"
