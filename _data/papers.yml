@@ -4,6 +4,16 @@
 #   arxiv (url), journal: {name, url}, extra: [{name, url}], note
 
 short:
+  - title: "Seen and Heard: The intrinsic populations of Gaia and LIGO-Virgo-KAGRA black holes"
+    authors: "**Aditya Vijaykumar**, Katelyn Breivik, Amanda M. Farah, Maya Fishbach, *et al.*"
+    year: 2026
+    arxiv: "https://arxiv.org/abs/2612.09223"
+
+  - title: "Line-of-Sight Acceleration-driven waveform corrections for unequal-mass compact binary coalescences"
+    authors: "Mohd Asim Ansari, Avinash Tiwari, Sajad A. Bhat, **Aditya Vijaykumar**, Shasvath J. Kapadia"
+    year: 2026
+    arxiv: "https://arxiv.org/abs/2610.08492"
+
   - title: "Identifying and characterizing extragalactic circum-CBC exoplanets with future gravitational-wave detectors"
     authors: "Avinash Tiwari, **Aditya Vijaykumar**, Shasvath J. Kapadia, Sourav Chatterjee"
     year: 2026
@@ -57,7 +67,7 @@ short:
     arxiv: "https://arxiv.org/abs/2511.04786"
     journal: { name: "ApJ", url: "https://doi.org/10.3847/1538-4357/ae8c3d" }
 
-  - title: "Evidence of the pair instability gap in the distribution of black hole masses"
+  - title: "Evidence of the pair-instability gap from black-hole masses"
     authors: "Hui Tong *et al.* (including **Aditya Vijaykumar**)"
     year: 2025
     arxiv: "https://arxiv.org/abs/2509.04151"
@@ -76,7 +86,7 @@ short:
     note: "Submitted to CQG."
 
   - title: "Hierarchical Triples vs. Globular Clusters: Binary black hole merger eccentricity distributions compete and evolve with redshift"
-    authors: "Andris Doroszmai, Isobel Romero-Shaw, **Aditya Vijaykumar**, Silvia Toonen, *et al.*"
+    authors: "Andris Dorozsmai, Isobel Romero-Shaw, **Aditya Vijaykumar**, Silvia Toonen, *et al.*"
     year: 2025
     arxiv: "https://arxiv.org/abs/2507.23212"
     journal: { name: "MNRAS", url: "https://doi.org/10.1093/mnras/staf1938" }
@@ -110,6 +120,12 @@ short:
     year: 2024
     arxiv: "https://arxiv.org/abs/2405.05038"
     journal: { name: "JCAP", url: "https://iopscience.iop.org/article/10.1088/1475-7516/2024/11/004" }
+
+  - title: "Consistent Eccentricities for Gravitational-wave Astronomy: Resolving Discrepancies between Astrophysical Simulations and Waveform Models"
+    authors: "**Aditya Vijaykumar**, Alexandra G. Hanselman, Michael Zevin"
+    year: 2024
+    arxiv: "https://arxiv.org/abs/2402.07892"
+    journal: { name: "ApJ", url: "https://doi.org/10.3847/1538-4357/ad4455" }
 
   - title: "Impact of higher harmonics of gravitational radiation on the population inference of binary black holes"
     authors: "Mukesh Kumar Singh, Shasvath J. Kapadia, **Aditya Vijaykumar**, Parameswaran Ajith"
@@ -162,7 +178,7 @@ short:
     extra:
       - { name: "Astrobites", url: "https://astrobites.org/2023/04/11/gravitational-waves-a-la-general-relativity-or-scrambled/" }
 
-  - title: "Impact of updated Multipole Love and f-Love Universal Relations in context of Binary Neutron Stars"
+  - title: "Impact of updated multipole Love numbers and f-Love universal relations in the context of binary neutron stars"
     authors: "Bikram Keshari Pradhan, **Aditya Vijaykumar**, Debarati Chatterjee"
     year: 2022
     arxiv: "https://arxiv.org/abs/2210.09425"
