@@ -229,6 +229,16 @@ short:
       - { name: "phys.org", url: "https://phys.org/news/2021-05-constraints-variation-gravitational-constant.html" }
 
 collaboration:
+  - title: "GWTC-6.0: Observations Up to the End of the Fourth LIGO-Virgo-KAGRA Observing Run"
+    authors: "Abac *et al.* (LIGO Scientific, Virgo, and KAGRA Collaborations, including **Aditya Vijaykumar**)"
+    year: 2026
+    arxiv: "https://arxiv.org/abs/2612.23563"
+
+  - title: "GWTC-6.0: Population Properties of Merging Compact Binaries"
+    authors: "Abac *et al.* (LIGO Scientific, Virgo, and KAGRA Collaborations, including **Aditya Vijaykumar**)"
+    year: 2026
+    arxiv: "https://arxiv.org/abs/2612.23189"
+
   - title: "GWTC-5.0: Population Properties of Merging Compact Binaries"
     authors: "Abac *et al.* (LIGO Scientific, Virgo, and KAGRA Collaborations, including **Aditya Vijaykumar**)"
     year: 2026
